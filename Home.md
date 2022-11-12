@@ -1,0 +1,36 @@
+## Kraken
+
+* Pros
+> 1. Es multiplataforma
+> 2. Puede correr casos en paralelo.
+* Contras
+> 1. La documentación no es tan detallada.
+> 2. Al correr en selenium necesita de java en la máquina
+> 3. Al utilizar las signals de Android, necesita los sdk de android.
+> 4. El contexto de las pruebas es independiente a los cambios realizados anteriormente.
+
+## Cypress
+
+* Pros
+> 1. Documentación mucho más completa
+> 2. Más sencillo de implementar
+* Contras
+> 1. Corre en su propio framework lo que lo hace molesto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
