@@ -3,6 +3,7 @@
 * Pros
 > 1. Es multiplataforma
 > 2. Puede correr casos en paralelo.
+> 3. Permite la simulación de varios usuarios y la comunicación entre ellos
 * Contras
 > 1. La documentación no es tan detallada.
 > 2. Al correr en selenium necesita de java en la máquina
