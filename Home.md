@@ -10,6 +10,7 @@
 > 2. Al correr en selenium necesita de java en la máquina
 > 3. Al utilizar las signals de Android, necesita los sdk de android.
 > 4. El contexto de las pruebas es independiente a los cambios realizados anteriormente.
+> 5. No permite seleccionar el escenario que se desea ejecutar ya que se ejecutan todos los que estén en la carpeta
 
 ## Cypress
 
@@ -17,6 +18,7 @@
 > 1. Documentación mucho más completa
 > 2. Más sencillo de implementar
 > 3. Permite manejar la sincronía de los eventos al detectar cuando un evento se completa
+> 4. Permite seleccionar el escenario a probar para evitar tener que probar todo nuevamente
 * Contras
 > 1. Corre en su propio framework lo que lo hace molesto
 
