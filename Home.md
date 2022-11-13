@@ -21,6 +21,7 @@
 > 4. Permite seleccionar el escenario a probar para evitar tener que probar todo nuevamente
 * Contras
 > 1. Corre en su propio framework lo que lo hace molesto
+> 2. Hacer que las pruebas estén en un lenguaje entendible por los stakeholders es complejo
 
 
 
