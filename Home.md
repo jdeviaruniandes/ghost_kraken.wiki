@@ -5,9 +5,10 @@
 > 2. Puede correr casos en paralelo.
 > 3. Permite la simulación de varios usuarios y la comunicación entre ellos
 > 4. Permite definir las pruebas en un lenguaje que es entendible por los stakeholders
-> 5. Funciona por medio de un protocolo de señalización y estas operaciones permiten personalizar la ejecución y la sincronía de la prueba al hacer que un usuario espere por una indicación brindada por otro usuario. Además, permiten abstraer mensajes y eventos que no podrían ser percibidos con la aproximación de caja negra.
-> 6. Tiene funcionalidades que inducen aleatoriedad, es decir que permite generar eventos aleatorios sobre la pantalla de un dispositivo. Estos permiten una exploración no sesgada del comportamiento de las aplicaciones a probar.
-> 7. Cuenta con la posibilidad de especificar un conjunto de datos relevantes para la prueba. Esto incluye la especificación de credenciales para inicio de sesión, valores para completar campos de entrada, entre otros.
+> 5. Funciona por medio de un protocolo de señalización y estas operaciones permiten personalizar la ejecución y la sincronía de la prueba al hacer que un usuario espere por una indicación brindada por otro usuario. 
+> 6. Permite abstraer mensajes y eventos que no podrían ser percibidos con la aproximación de caja negra.
+> 7. Tiene funcionalidades que inducen aleatoriedad, es decir que permite generar eventos aleatorios sobre la pantalla de un dispositivo. Estos permiten una exploración no sesgada del comportamiento de las aplicaciones a probar.
+> 8. Cuenta con la posibilidad de especificar un conjunto de datos relevantes para la prueba. Esto incluye la especificación de credenciales para inicio de sesión, valores para completar campos de entrada, entre otros.
 
 * Contras
 > 1. La documentación no es tan detallada.
