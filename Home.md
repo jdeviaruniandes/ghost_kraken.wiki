@@ -27,6 +27,8 @@
 > 3. Permite manejar la sincronía de los eventos al detectar cuando un evento se completa
 > 4. Permite seleccionar el escenario a probar para evitar tener que probar todo nuevamente
 > 5. Velocidad de ejecución rápida
+> 6. Tiene la capacidad de capturar el estado de la aplicación web en la prueba por medio de videos, capturas de pantalla y registros
+> 7. Permite controlar eventos especiales como eventos de red, eventos de consola, información de memoria local del navegador como cookies y permite la opción de depurar la prueba en tiempo real
 
 * Contras
 > 1. Corre en su propio framework lo que lo hace molesto
