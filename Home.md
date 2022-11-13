@@ -16,6 +16,7 @@
 * Pros
 > 1. Documentación mucho más completa
 > 2. Más sencillo de implementar
+> 3. Permite manejar la sincronía de los eventos al detectar cuando un evento se completa
 * Contras
 > 1. Corre en su propio framework lo que lo hace molesto
 
