@@ -29,6 +29,8 @@
 > 5. Velocidad de ejecución rápida
 > 6. Tiene la capacidad de capturar el estado de la aplicación web en la prueba por medio de videos, capturas de pantalla y registros
 > 7. Permite controlar eventos especiales como eventos de red, eventos de consola, información de memoria local del navegador como cookies y permite la opción de depurar la prueba en tiempo real
+> 8. Permite automatizar versiones ligeras de los navegadores que se instalen localmente junto con la librería. La interacción con estos navegadores se maneja de forma asíncrona, y se quita esta responsabilidad al usuario que crea las pruebas, ya que sus comandos esperan automáticamente una respuesta antes de continuar.
+> 9. Se pueden crear plugins, donde el manejo asíncrono ya pasa a ser responsabilidad del usuario.
 
 * Contras
 > 1. Corre en su propio framework lo que lo hace molesto
