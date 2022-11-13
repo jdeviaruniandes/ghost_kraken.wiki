@@ -12,6 +12,7 @@
 > 4. El contexto de las pruebas es independiente a los cambios realizados anteriormente.
 > 5. No permite seleccionar el escenario que se desea ejecutar ya que se ejecutan todos los que estén en la carpeta
 > 6. Velocidad de ejecución menor a la Cypress
+> 7. Opera en una modalidad de caja negra, por ende, las funcionalidades se limitan a lo que podría hacer un usuario común sobre el browser y la aplicación por medio de la interfaz gráfica.
 
 ## Cypress
 
